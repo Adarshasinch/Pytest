@@ -1,2 +1,0 @@
-CREATE EXTENSION IF NOT EXISTS vector;
-GRANT ALL ON SCHEMA public TO jnanakosha;
